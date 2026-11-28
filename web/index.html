@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NyayaVaani – Your Voice. Your Rights.</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&family=Tiro+Devanagari+Hindi&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head><body>
+<header><div class="logo">Nyaya<b>Vaani</b></div><span id="net">Online</span>
+<nav id="nav"><button data-s="home" aria-current="true">Home</button><button data-s="voice">Talk</button><button data-s="dash">My cases</button><button data-s="doc">Documents</button><button data-s="comp">Complaint</button><button data-s="aid">Legal aid</button></nav></header>
+<main>
+<section id="home" class="on">
+<h1>न्यायवाणी<br>Your voice. Your rights.</h1>
+<p style="font-size:20px;max-width:56ch">Bolkar apni samasya batayein. NyayaVaani aapke legal rights aur agle kadam saral bhasha mein samjhata hai – typing ya legal shabdon ke bina.</p>
+<div class="card"><b>Choose your language</b><div class="langs" id="langs"></div>
+<label style="display:flex;gap:10px;align-items:flex-start;font-weight:400"><input type="checkbox" id="consent" style="width:auto;margin-top:6px"> I agree to let NyayaVaani keep this conversation on this device so I can see it later. I can delete it anytime. (Without this, nothing is saved.)</label>
+<p><button class="btn ac" id="start" style="font-size:20px">Start talking</button></p></div>
+<div class="steps"><div class="card"><b>1. Speak</b><br>Tell your problem in Hindi, English or Hinglish.</div><div class="card"><b>2. Understand</b><br>Answers come from a verified law library, with sources.</div><div class="card"><b>3. Act</b><br>Prepare a complaint draft and find free legal aid.</div></div>
+<div class="sim"><b>Prototype honesty:</b> Voice input and spoken replies use your browser’s built-in speech engines (real, works best in Chrome). The legal library is a small seeded sample, and the reasoning is rule-based, not a live LLM. OCR is simulated. This is information, not legal advice.</div>
+</section>
+
+<section id="voice">
+<div class="card stage"><div id="wave"></div><div id="status">Tap the microphone and speak</div><div id="live"></div>
+<button id="mic" aria-label="Start or stop listening">🎙</button>
+<div class="row" style="justify-content:center;margin-top:12px"><button class="btn ghost" id="stop">Stop speaking</button><button class="btn ghost" id="replay">Replay answer</button></div>
+<div id="confirm" style="display:none;margin-top:10px"><b id="cq"></b><div class="row" style="justify-content:center"><button class="btn ac" id="cy">Yes</button><button class="btn ghost" id="cn">No, repeat</button></div></div></div>
+<div class="card"><div id="chat" aria-live="polite"></div><div id="sugg"></div>
+<form id="tf" class="row" style="margin-top:10px"><input id="ti" placeholder="Or type here…" autocomplete="off"><button class="btn">Send</button></form></div>
+</section>
+
+<section id="dash"><h2>My cases</h2>
+<div class="card"><b>Recent conversations</b><div id="d1" class="note">Nothing saved yet.</div></div>
+<div class="card"><b>Saved complaint drafts</b><div id="d2" class="note">No drafts yet.</div></div>
+<div class="card"><b>Uploaded documents</b><div id="d3" class="note">No documents yet.</div></div>
+<button class="btn ghost" id="del">Delete all my history</button></section>
+
+<section id="doc"><h2>Understand a document</h2>
+<div class="card"><input type="file" id="file" accept=".txt,.pdf,image/*"><p><button class="btn ghost" id="sample">Try a sample legal notice</button></p>
+<div class="sim">Text files are read for real. PDFs and photos need OCR, which is simulated here with a sample notice. Reading text does not prove a document is valid.</div></div>
+<div id="docout"></div></section>
+
+<section id="comp"><h2>Complaint draft</h2>
+<div class="sim">Fill the details (answers from your chat are pre-filled). Review before you use it. NyayaVaani never sends a complaint for you.</div>
+<div class="card grid2" id="cf"></div>
+<button class="btn ac" id="gen">Create draft</button>
+<div id="cout" style="display:none"><label for="ctext">Review and edit your draft</label><textarea id="ctext"></textarea>
+<div class="row" style="margin-top:8px"><button class="btn" id="cc">Copy text</button><button class="btn ghost" id="cp">Print / Save as PDF</button><button class="btn ghost" id="cs">Save to my cases</button></div><p class="note" id="cmsg"></p></div></section>
+
+<section id="aid"><h2>Free legal help</h2><div id="aidl"></div>
+<div class="sim">Only official national contacts are listed. Confirm numbers on the official sites before relying on them.</div></section>
+</main>
+<script src="config.js"></script>
+<script src="js/app.js"></script>
+</body></html>

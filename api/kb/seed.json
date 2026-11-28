@@ -1,0 +1,17 @@
+[
+ {"id":"wages","title":"Code on Wages, 2019","url":"https://indiacode.nic.in","verified":false,
+  "keywords":"salary wage wages unpaid payment tankhwah vetan paisa labour commissioner",
+  "text":{"hn":"Employer ko wages time par dene hote hain. Agar wages nahi mile, to aap labour authority (Labour Commissioner / Labour Office) mein unpaid wages ka claim kar sakte hain.",
+          "hi":"नियोक्ता को समय पर वेतन देना होता है। वेतन न मिलने पर आप श्रम प्राधिकरण (लेबर ऑफिस / लेबर कमिश्नर) में बकाया वेतन का दावा कर सकते हैं।",
+          "en":"Employers must pay wages on time. If wages are unpaid, you can file a claim for unpaid wages with the labour authority (Labour Office / Labour Commissioner)."}},
+ {"id":"evidence","title":"Evidence checklist (general guidance)","url":"https://labour.gov.in","verified":false,
+  "keywords":"evidence proof salary slip bank statement record saboot attendance messages",
+  "text":{"hn":"Salary slip, bank statement, appointment ya joining letter, attendance, WhatsApp/SMS messages aur saathi workers ke naam sambhal kar rakhein. Saboot na ho to bhi complaint ho sakti hai.",
+          "hi":"सैलरी स्लिप, बैंक स्टेटमेंट, नियुक्ति/जॉइनिंग पत्र, हाज़िरी, WhatsApp/SMS संदेश और साथी कर्मचारियों के नाम सुरक्षित रखें। सबूत न हों तब भी शिकायत हो सकती है।",
+          "en":"Keep salary slips, bank statements, appointment or joining letter, attendance, WhatsApp/SMS messages and names of co-workers. You can still complain without full proof."}},
+ {"id":"nalsa","title":"Legal Services Authorities Act, 1987 / NALSA","url":"https://nalsa.gov.in","verified":false,
+  "keywords":"free lawyer vakil legal aid nalsa dlsa muft kharcha helpline 15100",
+  "text":{"hn":"Kuch varg ke logon ko free legal services ka haq hai, aur District Legal Services Authority (DLSA) se madad mil sakti hai. NALSA helpline: 15100.",
+          "hi":"कुछ वर्ग के लोगों को मुफ़्त कानूनी सहायता का अधिकार है और ज़िला विधिक सेवा प्राधिकरण (DLSA) से मदद मिल सकती है। NALSA हेल्पलाइन: 15100।",
+          "en":"Certain groups are entitled to free legal services, and the District Legal Services Authority (DLSA) can help. NALSA helpline: 15100."}}
+]
